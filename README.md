@@ -12,7 +12,7 @@ This extension adds a plus/minus component to an input field, allowing the user 
 ## Development
 
 ### Prerequisites
-- Node.js 18+ and npm
+- Node.js 20.19+ (20.x), 22.12+ (22.x), or 24+ and npm
 - Azure DevOps Extension CLI: `npm install -g tfx-cli`
 
 ### Build and Package
@@ -31,6 +31,10 @@ npm run package-release
 
 # Run tests
 npm test
+
+# Install Chromium and run browser tests
+npm run test:ui:install
+npm run test:ui
 ```
 
 ### Project Structure
