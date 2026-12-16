@@ -51,7 +51,7 @@ stages:
   dependsOn: Build
   condition: succeeded()
   jobs: 
-  - template: deploy.yml@pipeline-templates
+  - template: deploy.yml
     parameters:
       environment: 'dev'
       extensionName: $(extensionName)
@@ -65,7 +65,7 @@ stages:
   dependsOn: DeployDev
   condition: succeeded()
   jobs:
-  - template: deploy.yml@pipeline-templates
+  - template: deploy.yml
     parameters:
       environment: 'test'
       extensionName: $(extensionName)
@@ -79,7 +79,7 @@ stages:
   dependsOn: DeployTest
   condition: succeeded()
   jobs:
-  - template: deploy.yml@pipeline-templates
+  - template: deploy.yml
     parameters:
       environment: 'public'
       extensionName: $(extensionName)
